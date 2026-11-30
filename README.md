@@ -79,10 +79,17 @@ Sửa `extension.json` → tăng `version` → push lên `main` → cập nhật
 Mở issue hoặc pull request. Mọi thay đổi phải giữ nguyên tắc: chỉ mod hình ảnh, không gian lận, không đóng gói tài sản thương hiệu.
 
 ## ✍️ Tác giả / Authors <a name = "authors"></a>
-- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project**
+- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project** (extension, manifest, launcher).
+- Tác giả các dự án GitHub liên quan tới game này / Authors of the related GitHub projects:
+  - [SilentNightSound/HI-Model-Importer](https://github.com/SilentNightSound/HI-Model-Importer) — tác giả **SilentNightSound**, giấy phép GPL-3.0 (đã tích hợp)
+  - [SilentNightSound/HI-Model-Importer-Assets](https://github.com/SilentNightSound/HI-Model-Importer-Assets) — tác giả **SilentNightSound**, giấy phép Không có LICENSE (đã tích hợp: bảng hash nhân vật HI3 (hashdb))
+  - [BuIlDaLiBlE/BetterHI3Launcher](https://github.com/BuIlDaLiBlE/BetterHI3Launcher) — tác giả **BuIlDaLiBlE**, giấy phép Unlicense (tham khảo: dò cài đặt)
+  - [heqyoufree/HonkaiImpactSkinID](https://github.com/heqyoufree/HonkaiImpactSkinID) — tác giả **heqyoufree**, giấy phép Không có LICENSE (đã tích hợp: mã skin HI3 cho hashdb)
+  - [leotorrez/HIMI-Package](https://github.com/leotorrez/HIMI-Package) — tác giả **leotorrez**, giấy phép Không có LICENSE (đã tích hợp)
+- Danh sách đầy đủ (gồm trình quản lý mod, công cụ chung, phần mềm đi kèm, dự án không tích hợp và lý do): **[CREDITS.md](CREDITS.md)**.
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
-- Tham khảo: SilentNightSound/HI-Model-Importer, leotorrez/HIMI-Package, BuIlDaLiBlE/BetterHI3Launcher, TwintailTeam/KeqingUnlock; mô hình extension của Aniyomi / Mangayomi / Nekoyomi.
+- Mô hình extension: aniyomiorg/aniyomi, kodjodevf/mangayomi, Seguaz/Nekoyomi. Quản lý mod: SpectrumQT/XXMI-Launcher, SilvVF/HoyoModManagerGo, jpbhatt21 & uyujkk/Integrated Mod Manager, Nexus-Mods/NexusMods.App.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
 ## Giấy phép / License
